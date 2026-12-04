@@ -15,6 +15,12 @@ export class TicketsService {
     return this.db.speedingTicket.findMany();
   }
 
+  findActive() {
+    return this.db.speedingTicket.findMany({
+      where: { active: true },
+    });
+  }
+
   findOne(id: number) {
     return this.db.speedingTicket.findUnique({
       where:{id}

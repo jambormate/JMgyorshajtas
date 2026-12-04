@@ -17,6 +17,11 @@ export class TicketsController {
     return this.ticketsService.findAll();
   }
 
+  @Get('active')
+  findActive() {
+    return this.ticketsService.findActive();
+  }
+
   @Get(':id')
   findOne(@Param('id') id: string) {
     return this.ticketsService.findOne(+id);
