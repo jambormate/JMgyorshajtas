@@ -11,3 +11,11 @@ generator client {
 datasource db {
   provider = "mysql"
 }
+
+model SpeedingTicket{
+  id Int @id @default(autoincrement())
+  licensePlate String
+  speed Int
+  fine Int
+  active Boolean @default(true)
+}
